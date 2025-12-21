@@ -111,7 +111,7 @@ nav .scrolled{
   color:forestgreen;
   border: 2px solid forestgreen;
   text-align: center;
-  background-image: url(../images/valley.jpg);
+  background-image: url(./images/valley.jpg);
   background-size: cover;
   background-position: center;
   transition: background-color .5s;
@@ -146,7 +146,7 @@ nav .scrolled{
   color: orange;
   border: 2px solid orange;
   text-align: center;
-  background-image: url(../images/mesa.jpg);
+  background-image: url(./images/mesa.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -176,7 +176,7 @@ nav .scrolled{
   color: teal;
   border: 2px solid teal;
   text-align: center;
-  background-image: url(../images/summit.jpg);
+  background-image: url(./images/summit.jpg);
   background-size: cover;
   background-position: center;
 }
@@ -213,11 +213,12 @@ html{
 
 .about-text{
   flex: 1;
+  text-align: center;
 }
 .about-image{
   width: 230px;
   height: 300px;
-  background-image: url(../images/headshot.png);
+  background-image: url(./images/headshot.png);
   background-size:contain;
   background-position: center;
 }
@@ -226,6 +227,7 @@ html{
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
   height: auto;
   padding-bottom: 50px;
 }
